@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="Forms\CustomerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\DashboardForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\DriversForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FieldForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\ManageForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\RegisterForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\RideOfferForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\DashboardScreen.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="UI\FieldTextBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="UI\PartHotspot.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="UI\RideScreen.cs">
+      <SubType>Component</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
