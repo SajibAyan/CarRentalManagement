@@ -45,3 +45,5 @@ C:\Users\sajib\Documents\Project\CarRentalManagement\obj\Debug\net8.0-windows\re
 C:\Users\sajib\Documents\Project\CarRentalManagement\obj\Debug\net8.0-windows\CarRentalManagement.pdb
 C:\Users\sajib\Documents\Project\CarRentalManagement\obj\Debug\net8.0-windows\CarRentalManagement.genruntimeconfig.cache
 C:\Users\sajib\Documents\Project\CarRentalManagement\obj\Debug\net8.0-windows\ref\CarRentalManagement.dll
+C:\Users\sajib\Documents\Project\CarRentalManagement\obj\Debug\net8.0-windows\CarRentalManagement.Forms.CustomerForm.resources
+C:\Users\sajib\Documents\Project\CarRentalManagement\obj\Debug\net8.0-windows\CarRentalManagement.sourcelink.json

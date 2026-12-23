@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CarRentalManagement")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+286fc0220a56c674b84fe232512da02e532d8b3f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d2d904e690361cce3189d2346f088da929690cc1")]
 [assembly: System.Reflection.AssemblyProductAttribute("CarRentalManagement")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CarRentalManagement")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
